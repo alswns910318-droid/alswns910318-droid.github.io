@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alswns910318-droid.github.io/sitemap.xml

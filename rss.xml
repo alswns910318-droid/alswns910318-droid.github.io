@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>대한바스&amp;타일 시공 사례</title>
+    <link>https://alswns910318-droid.github.io/</link>
+    <description>대구·경북 욕실 리모델링, 타일, 수도배관, 집수리 시공 사례</description>
+    <language>ko</language>
+    <atom:link href="https://alswns910318-droid.github.io/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>1200각 이태리 대형타일 욕실 올수리</title>
+      <link>https://alswns910318-droid.github.io/posts/bath-1200-tile-remodel.html</link>
+      <guid isPermaLink="true">https://alswns910318-droid.github.io/posts/bath-1200-tile-remodel.html</guid>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0900</pubDate>
+      <category>욕실 올수리</category>
+      <description>1200×1200 대형타일로 마감한 욕실 올수리 현장입니다. 조적 욕조, 방수, 도기·수전, 환풍기까지 한 번에 정리했습니다.</description>
+    </item>
+    <item>
+      <title>포항 금호어울림 아파트 욕실 2곳 올수리</title>
+      <link>https://alswns910318-droid.github.io/posts/pohang-bath-remodel.html</link>
+      <guid isPermaLink="true">https://alswns910318-droid.github.io/posts/pohang-bath-remodel.html</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0900</pubDate>
+      <category>욕실 올수리</category>
+      <description>포항 금호어울림 아파트의 안방 욕실과 거실 욕실 두 곳을 함께 올수리했습니다. 두 욕실 모두 처음 지어진 상태 그대로여서 철거부터 다시 시작했습니다.</description>
+    </item>
+    <item>
+      <title>대구 상인동 빌라 화장실 방수·타일 시공</title>
+      <link>https://alswns910318-droid.github.io/posts/sangin-villa-bathroom.html</link>
+      <guid isPermaLink="true">https://alswns910318-droid.github.io/posts/sangin-villa-bathroom.html</guid>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0900</pubDate>
+      <category>방수·타일</category>
+      <description>대구 달서구 상인동 다세대빌라(전용 33㎡)의 화장실을 철거하고 방수부터 다시 잡은 뒤 타일로 마감했습니다.</description>
+    </item>
+    <item>
+      <title>변기 배관 우측 20cm 이설</title>
+      <link>https://alswns910318-droid.github.io/posts/toilet-pipe-20cm-relocation.html</link>
+      <guid isPermaLink="true">https://alswns910318-droid.github.io/posts/toilet-pipe-20cm-relocation.html</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0900</pubDate>
+      <category>수도·배관</category>
+      <description>변기 위치가 벽과 너무 멀고 세면대와 간섭이 생겨, 배관을 우측 벽 쪽으로 약 20cm 옮긴 현장입니다. 바닥을 굴착하고 편심 배관으로 구배를 맞춘 뒤 액체방수로 마감했습니다.</description>
+    </item>
+    <item>
+      <title>변기 물이 계속 흐를 때, 원인과 확인 순서</title>
+      <link>https://alswns910318-droid.github.io/posts/toilet-running-water.html</link>
+      <guid isPermaLink="true">https://alswns910318-droid.github.io/posts/toilet-running-water.html</guid>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0900</pubDate>
+      <category>수전·도기 수리</category>
+      <description>변기에서 물 흐르는 소리가 그치지 않을 때, 대부분은 물탱크 안 부속 문제입니다. 직접 확인할 수 있는 순서와 수리 방법을 정리했습니다.</description>
+    </item>
+  </channel>
+</rss>
