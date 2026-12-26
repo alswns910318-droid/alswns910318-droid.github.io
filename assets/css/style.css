@@ -266,7 +266,7 @@ h1, h2, h3, h4 { line-height: 1.32; letter-spacing: -.02em; margin: 0; }
 .post-card .cover img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; transition: transform .4s ease; }
 .post-card:hover .cover img { transform: scale(1.03); }
 .post-grid .post-card:first-child .cover img { aspect-ratio: 16 / 7.6; }
-.cover--type {
+.post-card .cover.cover--type {
   aspect-ratio: 16 / 10; display: flex; flex-direction: column; justify-content: space-between;
   padding: 22px; color: #eaf5f3;
   background: linear-gradient(150deg, #10484b 0%, #0b2f31 100%);
@@ -276,7 +276,7 @@ h1, h2, h3, h4 { line-height: 1.32; letter-spacing: -.02em; margin: 0; }
 .cover--type .k svg { width: 20px; height: 20px; }
 .cover--type .big { font-size: clamp(1.5rem, 2.4vw, 2.1rem); font-weight: 700; letter-spacing: -.03em; line-height: 1.3; color: #fff; }
 .cover--type .sub { font-size: 13.5px; color: #a9cdc9; }
-.cover--accent { background: linear-gradient(150deg, #8a5a1c 0%, #4a2408 100%); }
+.post-card .cover.cover--accent { background: linear-gradient(150deg, #8a5a1c 0%, #4a2408 100%); }
 .cover--accent .k { color: #f4d9b0; }
 .cover--accent .sub { color: #f0dcc0; }
 
