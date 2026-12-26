@@ -3,9 +3,33 @@
   <channel>
     <title>대한바스&amp;타일 시공 사례</title>
     <link>https://alswns910318-droid.github.io/</link>
-    <description>대구·경북 욕실 리모델링, 타일, 수도배관, 집수리 시공 사례</description>
+    <description>대구·경북 욕실 리모델링, 타일, 수도배관, 누수 탐지·배관 수리, 집수리 시공 사례와 가이드</description>
     <language>ko</language>
     <atom:link href="https://alswns910318-droid.github.io/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>대구 아랫집 천장 누수 탐지 과정 — 원인 확인부터 최소 범위 수리까지</title>
+      <link>https://alswns910318-droid.github.io/posts/daegu-leak-detection-downstairs.html</link>
+      <guid isPermaLink="true">https://alswns910318-droid.github.io/posts/daegu-leak-detection-downstairs.html</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
+      <category>누수 탐지</category>
+      <description>아랫집 천장 누수는 계통 차단 시험으로 급수·난방·배수·방수 후보를 좁히고, 공압·청음·가스·열화상·배관내시경으로 교차 확인한 뒤 최소 범위만 개구해 수리합니다.</description>
+    </item>
+    <item>
+      <title>일배책 누수 청구 필수 서류 정리 — 소견서·견적서·사진 준비</title>
+      <link>https://alswns910318-droid.github.io/posts/leak-insurance-claim-documents.html</link>
+      <guid isPermaLink="true">https://alswns910318-droid.github.io/posts/leak-insurance-claim-documents.html</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
+      <category>보험 서류</category>
+      <description>일상배상책임보험(일배책) 누수 청구에 필요한 누수 소견서, 상세 견적서, 작업 전·중·후 사진, 영수증·세금계산서, 현장 체크리스트와 작성 포인트를 정리했습니다.</description>
+    </item>
+    <item>
+      <title>보일러 압력 저하·난방 배관 누수 자가 점검법과 탐지 순서</title>
+      <link>https://alswns910318-droid.github.io/posts/boiler-pressure-drop-heating-leak.html</link>
+      <guid isPermaLink="true">https://alswns910318-droid.github.io/posts/boiler-pressure-drop-heating-leak.html</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
+      <category>난방 누수</category>
+      <description>보일러 압력이 자꾸 떨어질 때 수도 계량기·분배기·안전밸브·팽창탱크를 확인하는 순서와 공압·청음·추적가스·열화상으로 난방 배관 누수를 탐지하는 과정을 정리했습니다.</description>
+    </item>
     <item>
       <title>1차 액체방수·2차 도막방수 욕실 올수리</title>
       <link>https://alswns910318-droid.github.io/posts/bath-two-coat-waterproof-remodel.html</link>

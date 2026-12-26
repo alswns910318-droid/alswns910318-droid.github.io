@@ -295,6 +295,9 @@ h1, h2, h3, h4 { line-height: 1.32; letter-spacing: -.02em; margin: 0; }
 }
 .post-card .meta .go { color: var(--brand); font-weight: 600; }
 
+/* 누수 탐지 가이드 카드 */
+.guides-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+
 .posts-more { margin-top: 26px; display: flex; justify-content: center; }
 
 /* ---------- 진행 방식 ---------- */
@@ -489,7 +492,7 @@ figcaption { margin-top: 10px; font-size: 13.5px; color: var(--muted); text-alig
   .hero { padding: 44px 0 56px; }
   .hero-media { order: -1; max-width: 560px; }
   .hero-badge { left: 10px; bottom: -14px; }
-  .service-grid, .post-grid { grid-template-columns: repeat(2, 1fr); }
+  .service-grid, .post-grid, .guides-grid { grid-template-columns: repeat(2, 1fr); }
   .post-grid .post-card:first-child { grid-column: span 2; }
   .post-grid .post-card:first-child .cover img,
   .post-grid .post-card:first-child .cover--type { aspect-ratio: 16 / 8.4; }
@@ -515,7 +518,7 @@ figcaption { margin-top: 10px; font-size: 13.5px; color: var(--muted); text-alig
   .nav-toggle { display: inline-flex; }
   .header-cta { display: none; }
   .site-header .container { position: relative; min-height: 60px; }
-  .service-grid, .post-grid, .steps, .related-grid { grid-template-columns: 1fr; }
+  .service-grid, .post-grid, .guides-grid, .steps, .related-grid { grid-template-columns: 1fr; }
   .post-grid .post-card:first-child { grid-column: auto; }
   .post-grid .post-card:first-child .cover img,
   .post-grid .post-card:first-child .cover--type { aspect-ratio: 16 / 10; }

@@ -7,8 +7,8 @@ GitHub Pages로 무료 배포되며, 주소는 **https://alswns910318-droid.gith
 
 | 경로 | 내용 |
 | --- | --- |
-| `index.html` | 메인 페이지 (시공 분야, 시공 사례, 진행 방식, 출장 지역, FAQ, 상담) |
-| `posts/*.html` | 시공 사례 포스팅 5편 |
+| `index.html` | 메인 페이지 (시공 분야, 시공 사례, 누수 탐지 가이드, 진행 방식, 출장 지역, FAQ, 상담) |
+| `posts/*.html` | 시공 사례 6편 + 누수 탐지·일배책 가이드 3편 |
 | `assets/css/style.css` | 전체 스타일 (모바일·PC 반응형) |
 | `assets/img/` | 시공 사진과 OG 이미지 |
 | `sitemap.xml`, `rss.xml`, `robots.txt` | 검색엔진 제출용 |
